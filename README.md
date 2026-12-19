@@ -1,5 +1,6 @@
-## Hi there 👋
+## Hey there!
 
+I'm a Undergraduate student at IISER Kolkata. I'm exploring different aspects of Biology, through chemistry, physics and little bit of coding. 
 <!--
 **nitinkumargit/nitinkumargit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
